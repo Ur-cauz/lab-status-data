@@ -1,0 +1,783 @@
+{
+ "schema_version": 2,
+ "generated_at": 1796577737,
+ "host": {
+  "status": "online",
+  "uptime_seconds": 178102,
+  "uptime_human": "2d 1h",
+  "cpu_threads": 12
+ },
+ "metrics": {
+  "cpu_percent": 4.2,
+  "load_1m": 1.47,
+  "load_5m": 1.48,
+  "load_15m": 1.49,
+  "mem_percent": 43.7,
+  "mem_used_gib": 6.5,
+  "mem_total_gib": 15.0,
+  "swap_percent": 6.6,
+  "disk_percent": 32.0,
+  "disk_used_gib": 151.0,
+  "disk_total_gib": 471.0,
+  "temps": {
+   "cpu": 46.4,
+   "nvme": 35.9,
+   "gpu": 41.0
+  }
+ },
+ "containers": [
+  {
+   "name": "App gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Automation engine",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Chat-ops bot",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Control center",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "DNS filter",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Docker API gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Docker API gateway (automation)",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "TV remote bridge",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "26 hours"
+  },
+  {
+   "name": "Tunnel connector",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Web gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "26 hours"
+  },
+  {
+   "name": "Game tunnel",
+   "category": "Games",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Docker API gateway (updates)",
+   "category": "Maintenance",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Update notifier",
+   "category": "Maintenance",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Cloud media database",
+   "category": "Media",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Cloud media storage",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "25 hours"
+  },
+  {
+   "name": "Download client",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Indexer manager",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Media requests",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Media server",
+   "category": "Media",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "24 hours"
+  },
+  {
+   "name": "Movie library",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "24 hours"
+  },
+  {
+   "name": "Subtitle manager",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "TV library",
+   "category": "Media",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "24 hours"
+  },
+  {
+   "name": "VPN gateway",
+   "category": "Media",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Alert router",
+   "category": "Observability",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Docker API gateway (monitor)",
+   "category": "Observability",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Docker API gateway (sentinel)",
+   "category": "Observability",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Host monitor",
+   "category": "Observability",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Host monitor agent",
+   "category": "Observability",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Host telemetry",
+   "category": "Observability",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Metrics database",
+   "category": "Observability",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Security sentinel",
+   "category": "Observability",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Service 1",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "20 hours"
+  },
+  {
+   "name": "Service 10",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Service 2",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "20 hours"
+  },
+  {
+   "name": "Service 3",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "20 hours"
+  },
+  {
+   "name": "Service 4",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "23 hours"
+  },
+  {
+   "name": "Service 5",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "20 hours"
+  },
+  {
+   "name": "Service 6",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "27 hours"
+  },
+  {
+   "name": "Service 7",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "46 hours"
+  },
+  {
+   "name": "Service 8",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "20 hours"
+  },
+  {
+   "name": "Service 9",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Cache",
+   "category": "Private cloud",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Cloud storage",
+   "category": "Private cloud",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Credentials vault",
+   "category": "Private cloud",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  },
+  {
+   "name": "Database",
+   "category": "Private cloud",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "2 days"
+  }
+ ],
+ "services": [
+  {
+   "name": "App gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Automation engine",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Chat-ops bot",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Control center",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "DNS filter",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Docker API gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Tunnel connector",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Web gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Game tunnel",
+   "category": "Games",
+   "status": "running"
+  },
+  {
+   "name": "Docker API gateway (updates)",
+   "category": "Maintenance",
+   "status": "running"
+  },
+  {
+   "name": "Update notifier",
+   "category": "Maintenance",
+   "status": "running"
+  },
+  {
+   "name": "Cloud media database",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Cloud media storage",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Download client",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Indexer manager",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Media requests",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Media server",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Movie library",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Subtitle manager",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "TV library",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "VPN gateway",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Host monitor",
+   "category": "Observability",
+   "status": "running"
+  },
+  {
+   "name": "Host monitor agent",
+   "category": "Observability",
+   "status": "running"
+  },
+  {
+   "name": "Host telemetry",
+   "category": "Observability",
+   "status": "running"
+  },
+  {
+   "name": "Metrics database",
+   "category": "Observability",
+   "status": "running"
+  },
+  {
+   "name": "Security sentinel",
+   "category": "Observability",
+   "status": "running"
+  },
+  {
+   "name": "Service 4",
+   "category": "Other",
+   "status": "running"
+  },
+  {
+   "name": "Cache",
+   "category": "Private cloud",
+   "status": "running"
+  },
+  {
+   "name": "Cloud storage",
+   "category": "Private cloud",
+   "status": "running"
+  },
+  {
+   "name": "Credentials vault",
+   "category": "Private cloud",
+   "status": "running"
+  },
+  {
+   "name": "Database",
+   "category": "Private cloud",
+   "status": "running"
+  }
+ ],
+ "incidents": [
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796575907,
+   "updated_at": 1796575907,
+   "resolved_at": 1796575917
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796573266,
+   "updated_at": 1796573266,
+   "resolved_at": 1796573277
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796571817,
+   "updated_at": 1796571817,
+   "resolved_at": 1796571827
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796563906,
+   "updated_at": 1796563906,
+   "resolved_at": 1796563917
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796561757,
+   "updated_at": 1796561757,
+   "resolved_at": 1796561767
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796558127,
+   "updated_at": 1796558127,
+   "resolved_at": 1796558137
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796555657,
+   "updated_at": 1796555657,
+   "resolved_at": 1796555667
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796555266,
+   "updated_at": 1796555266,
+   "resolved_at": 1796555277
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796554747,
+   "updated_at": 1796554747,
+   "resolved_at": 1796554757
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796545286,
+   "updated_at": 1796545286,
+   "resolved_at": 1796545297
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796542956,
+   "updated_at": 1796542956,
+   "resolved_at": 1796542967
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796539137,
+   "updated_at": 1796539137,
+   "resolved_at": 1796539147
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796535305,
+   "updated_at": 1796535305,
+   "resolved_at": 1796535317
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796534205,
+   "updated_at": 1796534205,
+   "resolved_at": 1796534217
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796533817,
+   "updated_at": 1796533817,
+   "resolved_at": 1796533827
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796533297,
+   "updated_at": 1796533297,
+   "resolved_at": 1796533307
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796531417,
+   "updated_at": 1796531417,
+   "resolved_at": 1796531427
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796530377,
+   "updated_at": 1796530377,
+   "resolved_at": 1796530387
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796530247,
+   "updated_at": 1796530247,
+   "resolved_at": 1796530257
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796530117,
+   "updated_at": 1796530117,
+   "resolved_at": 1796530127
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796526915,
+   "updated_at": 1796526915,
+   "resolved_at": 1796526927
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796525097,
+   "updated_at": 1796525097,
+   "resolved_at": 1796525107
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796524835,
+   "updated_at": 1796524835,
+   "resolved_at": 1796524847
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796523937,
+   "updated_at": 1796523937,
+   "resolved_at": 1796523946
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796523545,
+   "updated_at": 1796523545,
+   "resolved_at": 1796523557
+  }
+ ],
+ "backup": {
+  "status": "success",
+  "last_success_at": 1796507105,
+  "last_success_age_seconds": 70632,
+  "restore_test": {
+   "status": "passed",
+   "last_run_at": 1796148506
+  }
+ },
+ "migrations": [
+  {
+   "name": "TV",
+   "percent": 100.0,
+   "done_gib": 105.4,
+   "total_gib": 105.4,
+   "state": "done",
+   "active": false,
+   "eta": "0s"
+  }
+ ],
+ "media": {
+  "active_streams": 0
+ },
+ "summary": {
+  "containers_total": 45,
+  "running": 45,
+  "healthy": 20,
+  "unhealthy": 0,
+  "stopped": 0,
+  "services_total": 31,
+  "services_ok": 31,
+  "alarms_active": 0,
+  "alarms_unacked": 0
+ }
+}
