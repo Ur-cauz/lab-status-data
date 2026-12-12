@@ -1,0 +1,473 @@
+{
+ "schema_version": 2,
+ "generated_at": 1797076270,
+ "host": {
+  "status": "online",
+  "uptime_seconds": 200186,
+  "uptime_human": "2d 7h",
+  "cpu_threads": 12
+ },
+ "metrics": {
+  "cpu_percent": 63.4,
+  "load_1m": 0.22,
+  "load_5m": 0.13,
+  "load_15m": 0.13,
+  "mem_percent": 28.5,
+  "mem_used_gib": 4.3,
+  "mem_total_gib": 15.0,
+  "swap_percent": 1.8,
+  "disk_percent": 72.3,
+  "disk_used_gib": 340.0,
+  "disk_total_gib": 471.0,
+  "temps": {
+   "cpu": 50.0,
+   "nvme": 34.9,
+   "gpu": 44.0
+  }
+ },
+ "containers": [
+  {
+   "name": "App gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Automation engine",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Chat-ops bot",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Control center",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Docker API gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Web gateway",
+   "category": "Core",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Media server",
+   "category": "Media",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "VPN gateway",
+   "category": "Media",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Security sentinel",
+   "category": "Observability",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 1",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "About an hour"
+  },
+  {
+   "name": "Service 10",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 11",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 2",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 3",
+   "category": "Other",
+   "state": "exited",
+   "health": "none",
+   "status": "stopped",
+   "uptime": null
+  },
+  {
+   "name": "Service 4",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 5",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 6",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 7",
+   "category": "Other",
+   "state": "running",
+   "health": "healthy",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 8",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  },
+  {
+   "name": "Service 9",
+   "category": "Other",
+   "state": "running",
+   "health": "none",
+   "status": "running",
+   "uptime": "11 hours"
+  }
+ ],
+ "services": [
+  {
+   "name": "App gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Automation engine",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Chat-ops bot",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Control center",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Docker API gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Web gateway",
+   "category": "Core",
+   "status": "running"
+  },
+  {
+   "name": "Media server",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "VPN gateway",
+   "category": "Media",
+   "status": "running"
+  },
+  {
+   "name": "Security sentinel",
+   "category": "Observability",
+   "status": "running"
+  }
+ ],
+ "incidents": [
+  {
+   "title": "Service 3 is stopped",
+   "severity": "high",
+   "state": "active",
+   "opened_at": 1796900346,
+   "updated_at": 1797076265,
+   "resolved_at": null
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1797027964,
+   "updated_at": 1797027964,
+   "resolved_at": 1797027974
+  },
+  {
+   "title": "Disk space warning",
+   "severity": "medium",
+   "state": "resolved",
+   "opened_at": 1796975146,
+   "updated_at": 1796994624,
+   "resolved_at": 1796994634
+  },
+  {
+   "title": "VPN gateway is failing health checks",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1795636142,
+   "updated_at": 1796984626,
+   "resolved_at": 1796984636
+  },
+  {
+   "title": "Service 9 is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796409778,
+   "updated_at": 1796950868,
+   "resolved_at": 1796950884
+  },
+  {
+   "title": "Service 7 is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796413870,
+   "updated_at": 1796950868,
+   "resolved_at": 1796950884
+  },
+  {
+   "title": "Service 5 is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796480276,
+   "updated_at": 1796950868,
+   "resolved_at": 1796950884
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796904606,
+   "updated_at": 1796913126,
+   "resolved_at": 1796913136
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796478286,
+   "updated_at": 1796910476,
+   "resolved_at": 1796910486
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796829465,
+   "updated_at": 1796906806,
+   "resolved_at": 1796906816
+  },
+  {
+   "title": "A service is failing health checks",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796876286,
+   "updated_at": 1796878406,
+   "resolved_at": 1796878416
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796853365,
+   "updated_at": 1796853365,
+   "resolved_at": 1796853375
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796853335,
+   "updated_at": 1796853335,
+   "resolved_at": 1796853345
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796853085,
+   "updated_at": 1796853085,
+   "resolved_at": 1796853096
+  },
+  {
+   "title": "Service 8 is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796851355,
+   "updated_at": 1796851355,
+   "resolved_at": 1796851365
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796217550,
+   "updated_at": 1796840085,
+   "resolved_at": 1796840095
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796409778,
+   "updated_at": 1796839933,
+   "resolved_at": 1796839946
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796830325,
+   "updated_at": 1796830325,
+   "resolved_at": 1796830335
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796829435,
+   "updated_at": 1796829435,
+   "resolved_at": 1796829445
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796828366,
+   "updated_at": 1796828366,
+   "resolved_at": 1796828375
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796827195,
+   "updated_at": 1796827195,
+   "resolved_at": 1796827205
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796821725,
+   "updated_at": 1796821725,
+   "resolved_at": 1796821735
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796821715,
+   "updated_at": 1796821715,
+   "resolved_at": 1796821725
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1795632082,
+   "updated_at": 1796816944,
+   "resolved_at": 1796816954
+  },
+  {
+   "title": "A service is stopped",
+   "severity": "high",
+   "state": "resolved",
+   "opened_at": 1796753284,
+   "updated_at": 1796816944,
+   "resolved_at": 1796816954
+  }
+ ],
+ "backup": {
+  "status": "success",
+  "last_success_at": 1797025416,
+  "last_success_age_seconds": 50854,
+  "restore_test": {
+   "status": "passed",
+   "last_run_at": 1796148506
+  }
+ },
+ "migrations": [
+  {
+   "name": "TV",
+   "percent": 100.0,
+   "done_gib": 105.4,
+   "total_gib": 105.4,
+   "state": "done",
+   "active": false,
+   "eta": "0s"
+  }
+ ],
+ "media": {
+  "active_streams": 1
+ },
+ "summary": {
+  "containers_total": 20,
+  "running": 19,
+  "healthy": 9,
+  "unhealthy": 0,
+  "stopped": 1,
+  "services_total": 9,
+  "services_ok": 9,
+  "alarms_active": 1,
+  "alarms_unacked": 1
+ }
+}
